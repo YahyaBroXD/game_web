@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>my card game</title>
+  <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+  <main>
+    <h1>find the matching cards !!</h1>
+    <p>click 2 cards if they are the same you get a point !!</p>
+
+     <div class="game-wrap">
+    <div class="header">
+      <div class="stats">
+        <div class="stat"><div class="stat-val" id="moves">0</div><div class="stat-label">Coups</div></div>
+        <div class="stat"><div class="stat-val" id="pairs">0</div><div class="stat-label">Paires</div></div>
+        <div class="stat"><div class="stat-val" id="timer">0s</div><div class="stat-label">Temps</div></div>
+      </div>
+      <button class="btn-restart" id="restartBtn">↺ Rejouer</button>
+    </div>
+    <div class="grid" id="grid"></div>
+    <div class="win-banner" id="winBanner"></div>
+  </div>
+
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

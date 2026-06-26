@@ -1,0 +1,43 @@
+body{
+    background-color: rgb(235, 210, 193);
+    font-family: 'Courier New', Courier, monospace;
+}
+main{
+    height: 90vh;
+}
+
+footer{
+    background-color: rgb(97, 131, 117);
+}
+footer p{
+    color: #fff;
+    text-align: center;
+}
+main h1{
+    text-align: center;
+}
+.r{
+    display: flex;
+    background-color: aqua;
+}
+.l{
+    display: flex;
+    background-color: #d48f4e;  
+}
+table{
+    width: 100%;
+    font-size: 30px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+table .m1{
+    padding: 40px;
+    background-color: #d6985d;
+}
+table .m2{
+    padding: 40px;
+    background-color: rgb(100, 100, 236);
+}
+main h1{
+    font-size: 60px;
+    color: red;
+}
